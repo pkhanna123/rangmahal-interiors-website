@@ -1,0 +1,59 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Rangmahal Atelier (concept site)</title><meta name="description" content="A Rajput style interiors page. Scroll to walk through a carved arch and into four rooms. Created and made by Parikshit Khanna."><link rel="stylesheet" href="fonts.css"><style>
+:root{--cream:#fbeedd;--gold:#e6b566;--sb:0px}
+body{background:#1c0f0a;color:var(--cream)}
+.hero{height:620svh;position:relative}.pin{position:sticky;top:0;height:100svh;overflow:hidden;background:#1c0f0a}
+.room{position:absolute;inset:0;will-change:transform,clip-path}.room img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;will-change:transform}
+.shade{position:absolute;inset:0;z-index:18;background:linear-gradient(0deg,#170b06e6,#170b0640 34%,transparent 55%),linear-gradient(180deg,#170b0699,transparent 22%);opacity:0}
+.arch{position:absolute;inset:0;z-index:20;will-change:transform;transform-origin:50% 62%}.arch img{position:absolute;width:100%;height:100%;object-fit:cover}
+.arch:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 46% 70% at 50% 62%,transparent 55%,#1c0f0a99)}
+nav{position:absolute;z-index:80;left:3vw;right:3vw;top:24px;display:flex;align-items:center;justify-content:space-between;font-size:15px;font-weight:500}
+.logo{font:700 21px/1 Cinzel;letter-spacing:.14em}.links{display:flex;gap:32px}.pill{border-radius:999px;padding:13px 24px;font-weight:600;font-size:14px;background:var(--gold);color:#2b1408}
+nav>*{background:#1c0f0ac7;border-radius:999px;padding:14px 22px}nav>.pill{background:var(--gold)}
+.dev{position:absolute;z-index:16;left:0;right:0;top:50%;text-align:center;font:400 1px/1.1 Rozha;color:#fff6e6;white-space:nowrap;text-shadow:0 .02em .18em #2b140899;will-change:transform}
+.sub{position:absolute;z-index:26;left:0;right:0;bottom:calc(6svh + var(--sb));text-align:center;will-change:transform}
+.sub h1{font:500 clamp(23px,2.35vw,42px)/1.2 Cinzel;letter-spacing:.02em;text-shadow:0 2px 22px #1c0f0a}.sub p{font:italic 23px/1.3 "Instrument Serif";margin-top:8px;text-shadow:0 1px 14px #1c0f0a}
+.cap{position:absolute;z-index:40;left:4vw;bottom:calc(7svh + var(--sb));max-width:min(780px,60vw);opacity:0}
+.cap h2{font:500 clamp(40px,6.4vw,104px)/1 Cinzel;letter-spacing:-.015em;overflow:hidden}.cap h2 span{display:inline-block;will-change:transform}
+.cap p{font-size:19px;line-height:1.5;margin-top:16px;max-width:32em;color:#fbeedddd}
+.mats{position:absolute;z-index:40;right:4vw;bottom:calc(7svh + var(--sb));display:flex;gap:12px;opacity:0}.mats div{text-align:center;font:500 11.5px Mono}.mats i{display:block;width:74px;height:74px;border-radius:18px;margin-bottom:9px;box-shadow:inset 0 1px 0 #ffffff66,0 10px 22px #0006}
+.bar{position:absolute;z-index:50;right:3vw;top:50%;transform:translateY(-50%);display:grid;gap:10px}.bar b{display:block;width:3px;height:44px;border-radius:9px;background:#ffffff3d;overflow:hidden}.bar b i{display:block;width:100%;height:100%;background:var(--gold);transform-origin:top}
+.studio{background:#f7eadb;color:#3a1a0e;padding:150px 4vw 120px;display:grid;grid-template-columns:1.25fr 1fr;gap:5vw;align-items:center}.studio h2{font:500 clamp(36px,5.6vw,92px)/1.02 Cinzel;letter-spacing:-.02em}.studio p{font-size:19px;line-height:1.6;margin:26px 0}.studio img{width:100%;height:70vh;object-fit:cover;border-radius:999px 999px 28px 28px}.studio .pill{background:#7a2415;color:#fff1df;display:inline-block}
+footer{padding:80px 4vw 40px;overflow:hidden}.big{font:400 17vw/1 Rozha;color:var(--gold);white-space:nowrap;margin:20px 0}
+@media(max-aspect-ratio:1/1){.dev{z-index:24}}
+@media(max-width:760px){.links{display:none}nav{left:16px;right:16px;top:16px}.logo{font-size:15px}nav .pill{padding:12px 16px}.sub{padding:0 20px}.cap{left:22px;right:22px;max-width:none;bottom:calc(17svh + var(--sb))}.cap p{font-size:16.5px;margin-top:10px}.mats{left:22px;right:auto;bottom:calc(4svh + var(--sb));gap:10px}.mats i{width:52px;height:52px;border-radius:14px;margin-bottom:6px}.mats div{font-size:10px}.bar{right:12px}.studio{grid-template-columns:1fr;padding:80px 20px}.studio img{height:56vh}}
+</style></head><body>
+<section class="hero"><div class="pin">
+<div id="rooms"></div><div class="dev" id="dev">रंगमहल</div><div class="shade" id="shade"></div>
+<div class="arch" id="arch"><picture><source media="(max-aspect-ratio:1/1)" srcset="img/arch-tall.webp"><img src="img/arch.webp" alt="Carved sandstone arch"></picture></div>
+<nav><span class="logo">RANGMAHAL</span><div class="links"><a href="#studio">Rooms</a><a href="#studio">Craft</a><a href="#studio">Studio</a></div><a class="pill" href="#studio">Book a visit</a></nav>
+<div class="sub" id="sub"><h1>Homes with a royal memory</h1><p>Scroll to walk in</p></div><div id="caps"></div><div class="bar" id="bar"></div>
+</div></section>
+<section class="studio" id="studio"><div><h2>Drawn by hand. Built for today.</h2><p>Mirror work, carved stone, block print and brass, planned around the way your family lives now: hidden storage, soft light and air conditioning you never see.</p><a class="pill" href="#top">Start with one room</a></div><img src="img/room-4.webp" alt="Courtyard with a pool"></section>
+<footer><div class="concept">Created and made by Parikshit Khanna, with Claude. This is a concept site. Rangmahal Atelier is not a real company. Pictures are AI-made.</div><div class="big">रंगमहल</div></footer>
+<script src="core.js"></script><script>
+const C=Core,$=i=>document.getElementById(i),mob=()=>innerWidth<innerHeight;
+const R=[{t:'The Durbar',p:'A living room that knows how to receive a guest.',m:[['#c9826b','Sandstone'],['#8c1f28','Silk'],['#c99a4a','Brass']],o:'50% 50%'},
+{t:'Sheesh Mahal',p:'Thousands of tiny mirrors, one quiet bedroom.',m:[['linear-gradient(135deg,#e9eef2,#9fb0bd 50%,#f7fafb)','Mirror'],['#e9d6bd','Marble'],['#c08a3e','Gold leaf']],o:'50% 50%'},
+{t:'Neel Bhoj',p:'Indigo walls for dinners that run late.',m:[['#1f3b73','Indigo'],['#f0e6d6','Lime plaster'],['#7a4a26','Teak']],o:'50% 50%'},
+{t:'The Aangan',p:'Still water, open sky, evening tea.',m:[['#2f7f86','Pool tile'],['#d49a7c','Red stone'],['#c9973f','Lamp light']],o:'50% 50%'}];
+$('rooms').innerHTML=R.map((r,i)=>`<div class="room" style="z-index:${i+1}"><img src="img/room-${i+1}.webp" alt="${r.t}" style="object-position:${r.o}"></div>`).join('');
+$('caps').innerHTML=R.map(r=>`<div class="cap"><h2>${[...r.t].map(c=>`<span>${c==' '?'&nbsp;':c}</span>`).join('')}</h2><p>${r.p}</p></div><div class="mats">${r.m.map(m=>`<div><i style="background:${m[0]}"></i>${m[1]}</div>`).join('')}</div>`).join('');
+$('bar').innerHTML=R.map(()=>'<b><i></i></b>').join('');
+const rm=[...$('rooms').children],cap=[...document.querySelectorAll('.cap')],mt=[...document.querySelectorAll('.mats')],br=[...document.querySelectorAll('.bar i')];
+// the arch-shaped window each new room opens through
+const archPath=(w,h,k)=>{const W=w*k*1.5,cx=w/2,x0=cx-W/2,x1=cx+W/2,top=h*(1-k*1.45),s=Math.min(W*.42,h*.5);return`path("M${x0} ${h+4} L${x0} ${top+s} C${x0} ${top+s*.45} ${cx-W*.2} ${top+s*.22} ${cx} ${top} C${cx+W*.2} ${top+s*.22} ${x1} ${top+s*.45} ${x1} ${top+s} L${x1} ${h+4} Z")`};
+function size(){const d=$('dev');d.style.fontSize='100px';const r=document.createRange();r.selectNodeContents(d);d.style.fontSize=100*innerWidth*(mob()?.8:.36)/r.getBoundingClientRect().width+'px'}document.fonts.ready.then(size);addEventListener('resize',size);
+C.onFrame(t=>{const H=innerHeight,W=innerWidth,p=C.clamp(scrollY/(H*5.2));if(scrollY>H*5.4)return;
+  const a=C.range(p,0,.2),ae=a*a*(3-2*a),intro=C.out(C.range(t,0,1.6));
+  const A=$('arch');A.style.visibility=a>=1?'hidden':'visible';A.style.transform=`translate3d(${-C.mouse.x*12}px,${-C.mouse.y*6}px,0) scale(${1.02+(1-intro)*.1+ae*ae*3.6})`;A.style.opacity=1-C.range(a,.72,1);
+  const D=$('dev'),dq=C.range(a,.1,.62);D.style.transform=`translate3d(${C.mouse.x*8}px,${-50-(1-intro)*-18}%,0) scale(${.92+.08*intro+ae*.5})`;D.style.opacity=intro*(1-dq);D.style.top=(mob()?40:43)+'%';
+  const S=$('sub');S.style.opacity=C.out(C.range(t,.35,1.5))*(1-C.range(a,.05,.4));S.style.transform=`translateY(${(1-C.out(C.range(t,.35,1.5)))*40-a*60}px)`;$('shade').style.opacity=C.range(a,.6,1);
+  rm.forEach((r,i)=>{const s0=.2+i*.2,open=i?C.inOut(C.range(p,s0-.055,s0+.065)):1,gone=i<3&&p>s0+.27;r.style.visibility=open>0&&!gone?'visible':'hidden';if(open<=0||gone)return;
+    r.style.clipPath=open>=1?'none':archPath(W,H,open*.98+.001);
+    const q=C.range(p,s0-.2,s0+.26),im=r.firstElementChild;im.style.transform=`translate3d(${-C.mouse.x*10}px,${-C.mouse.y*6}px,0) scale(${i?1.3-.22*C.out(open)+.05*q:1.24-.16*ae+.06*q})`});
+  cap.forEach((c,i)=>{const s0=.2+i*.2,q=C.range(p,s0+.015,s0+.085),o=i<3?1-C.range(p,s0+.13,s0+.165):1;c.style.opacity=q>0?o:0;[...c.firstElementChild.children].forEach((x,k)=>{const e=C.out(C.clamp(q*1.9-k*.06));x.style.transform=`translate3d(0,${(1-e)*105}%,0)`});c.lastElementChild.style.opacity=C.range(q,.5,1);
+    mt[i].style.opacity=q>.3?o:0;[...mt[i].children].forEach((x,k)=>{const e=C.back(C.clamp(q*2.2-.7-k*.18));x.style.transform=`translateY(${(1-e)*60}px) scale(${.7+.3*e})`;x.style.opacity=C.clamp(e)});
+    br[i].style.transform=`scaleY(${C.range(p,s0-.02,s0+.17)})`})});
+C.start(()=>{const W=innerWidth,H=innerHeight,k=H*5.2;return{dur:12,cues:[],cursor:[[0,W*.56,H*.6],[3,W*.52,H*.56],[7,W*.62,H*.42],[12,W*.5,H*.5]],
+ scroll:[[0,0],[1.1,0],[3.9,k*.262],[4.7,k*.3],[6.1,k*.466],[6.9,k*.5],[8.3,k*.666],[9.1,k*.7],[10.5,k*.872],[12,k*.93]]}});
+</script></body></html>
